@@ -1,4 +1,4 @@
-update ra koni
+kapoy update readme
 
 
 ![My Screenshot](PIc.png)
